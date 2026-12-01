@@ -18,6 +18,17 @@ USB-le või arhiivi.
 
 ## Kuidas kasutada
 
+**Otse saidilt (ilma allalaadimiseta).** Ava [`pildipank.html`](../pildipank.html),
+vajuta foto all nuppu „Kopeeri link“ ja pane saadud aadress oma lehe koodi:
+
+```html
+<img src="https://evaliisaaibast.github.io/malliriiul/pildid/loomad/kass-portree.jpg" alt="Kass">
+```
+
+Aadress arvutatakse lehe enda URL-ist, seega Raspberry Pi peal
+(nt `http://malliriiul.local/pildipank.html`) annab sama nupp Pi enda aadressi ja
+pilt jõuab kohale ka siis, kui õpilase leht seisab hoopis teises kaustas.
+
 **Mallis.** Kopeeri sobiv fail malli enda `pildid/` kausta ja viita sellele:
 
 ```html

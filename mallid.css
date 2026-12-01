@@ -286,6 +286,25 @@
   grid-template-columns: repeat(3, 1fr);
 }
 
+.mallid-juhend__markus {
+  max-width: 780px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--joon);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4d463d;
+}
+
+.mallid-juhend__markus code {
+  font-family: var(--mono);
+  font-size: 0.8em;
+  background: rgba(25, 22, 19, 0.06);
+  border-radius: 5px;
+  padding: 1px 5px;
+  overflow-wrap: anywhere;
+}
+
 .samm code {
   font-family: var(--mono);
   font-size: 0.82em;

@@ -239,6 +239,7 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  background: #e8e1d4;
   transition: transform 0.35s ease;
 }
 
@@ -296,6 +297,59 @@
   border-color: var(--tint);
   color: var(--tint);
   box-shadow: 2px 2px 0 var(--tint);
+}
+
+/* ---------- Lingi algus ja kopeerimine ---------- */
+
+.pildipank__vihje {
+  max-width: 640px;
+  margin-top: 12px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.7;
+  color: var(--hall);
+}
+
+.pildipank__aadress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 0 0 4px;
+  padding: 10px 14px;
+  border: 1px dashed var(--joon);
+  border-radius: 12px;
+  background: var(--paber-helendus);
+}
+
+.pildipank__aadress-silt {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hall);
+  white-space: nowrap;
+}
+
+.pildipank__aadress-vaartus {
+  flex: 1 1 260px;
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--tint);
+  overflow-wrap: anywhere;
+}
+
+.pilt__nupud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pilt__kopeeri--tee {
+  padding: 7px 11px;
+  font-size: 0.72rem;
+  opacity: 0.85;
 }
 
 /* ---------- Väiksemad ekraanid ---------- */
