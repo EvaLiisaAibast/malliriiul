@@ -51,17 +51,35 @@ MIDA MUUTA
    mis on siltide > ja < vahel.
 4. Pildid on read kujul:
       <img src="pildid/kass-portree.jpg" alt="Kass vaatab kaamerasse">
-   Vaheta src väärtus oma pildi vastu. Alt lahtrisse kirjuta, mida pildil näha on.
+   Vaheta src väärtus oma pildi või pildipanga lingi vastu. Alt lahtrisse
+   kirjuta, mida pildil näha on.
 5. Värvid ja fondid on faili stiil.css alguses plokis :root. Muuda seal
    väärtusi ja terve leht muutub koos sinuga.
 
 PILDID
 ------
-Malliga on kaasas kaust „pildid/“, kus on veebi jaoks optimeeritud näidispildid.
+Malliga on kaasas ainult selle malli pildid (kaust „pildid/“). Ülejäänud
+töötoa fotod on Malliriiuli saidi pildipangas ja sealt saab iga pildi aadressi
+ilma midagi alla laadimata.
 
-Uue pildi lisamiseks:
+Näiteks: mall on autodest, aga tahad sisse panna lennuki.
+  1. ava saidil leht „Pildipank“ (pildipank.html)
+  2. otsi „lennuk“ ja vajuta pildi all nuppu „Kopeeri link“
+  3. pane saadud aadress index.html-is <img> rea src kohale:
+        <img src="TERVE-AADRESS/pildid/soidukid/lennuk-siluett.jpg" alt="Lennuk taevas">
+  4. pilt laetakse Malliriiuli saidilt iga kord, kui keegi sinu lehte avab
+
+Aadressi alguse (osa enne /pildid/) kirjutab pildipank ise välja, sest leht
+loeb selle sellelt aadressilt, kus ta parajasti lahti on. Kopeeritud lingis on
+see juba sees – sa ei pea seda ise välja mõtlema. Nii töötab link ka siis, kui
+sinu enda leht seisab hoopis teises kaustas.
+
+Nii saab igasse malli panna ükskõik millise 85 fotoga. Kui tahad kõik pildid
+endi arvutisse, laadi saidilt zip/koik-mallid.zip.
+
+Päris oma pildi lisamiseks:
   a) pane fail kausta „pildid/“ ja kirjuta src="pildid/sinu-pilt.jpg"
-  b) või kasuta pildiserverit: src="http://pildid.local/loomad/sinu-pilt.jpg"
+  b) või jäta pilt kuhugi mujale veebi ja kirjuta selle terve aadress
 
 Hoia pilt mõistliku suurusega (pikem külg umbes 1600 px, alla 1 MB).
 Kontrolli, et failinimi oleks täpselt sama, sh suured ja väikesed tähed.
