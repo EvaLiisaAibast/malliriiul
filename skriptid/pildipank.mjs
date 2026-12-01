@@ -51,10 +51,6 @@ function pildidKaustast(kaust) {
     .sort((a, b) => a.localeCompare(b, "et"));
 }
 
-/* Varuvariant ilma JavaScriptita: kui skript ei jookse, näitab leht ikka
-   seda aadressi, kus sait avalikus internetis seisab. */
-const AVALIK_JUUR = "https://evaliisaaibast.github.io/malliriiul/";
-
 function kaart(kaust, failinimi) {
   const tee = `pildid/${kaust}/${failinimi}`;
   const nimi = pealkiri(failinimi);
@@ -133,8 +129,9 @@ const html = `<!DOCTYPE html>
           Pilt laetakse Malliriiuli saidilt iga kord, kui keegi sinu lehte avab.
         </p>
         <p class="pildipank__vihje">
-          Lingi algus on selle saidi aadress ja leht kirjutab selle ise välja:
-          Raspberry Pi peal näitab nupp Pi enda aadressi, GitHubis lehe aadressi.
+          Lingi algus on selle saidi enda aadress ja leht kirjutab selle ise välja –
+          Raspberry Pi peal näitab nupp Pi aadressi, ükskõik kus leht ka ei seisa.
+          (Kui seal on ainult „…/“, ei jooksnud lehe skript – värskenda lehte.)
           Kui laadisid ZIP-i, sobib lühem tee (nupp „Tee“).
         </p>
         <p class="pildipank__meta">Fotod: Jaak Aibast (andis ühiskasutuseks 88 pilti) · Tehtud INSA insapäevade raames</p>
@@ -159,7 +156,7 @@ const html = `<!DOCTYPE html>
 
     <div class="pildipank__aadress">
       <span class="pildipank__aadress-silt">Lingi algus</span>
-      <code class="pildipank__aadress-vaartus" id="pildi-juur">${AVALIK_JUUR}</code>
+      <code class="pildipank__aadress-vaartus" id="pildi-juur">…/</code>
       <button class="pilt__kopeeri" id="kopeeri-juur" type="button">Kopeeri aadress</button>
     </div>
 
